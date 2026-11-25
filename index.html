@@ -12,11 +12,6 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
     <!-- Konfiguracja Tailwind dla spójnych kolorów -->
     <script>
         tailwind.config = {
@@ -78,10 +73,10 @@
         <div class="flex justify-between items-center h-20">
             <div class="flex-shrink-0 flex items-center">
                 <a href="#" class="flex items-center gap-2">
-                    <!-- Mobile Logo (Visible on mobile, hidden on md screens and up) -->
+                    <!-- Mobile Logo -->
                     <img src="logo_mini.png" class="block md:hidden" width="60" alt="Mini Logo">
 
-                    <!-- Desktop Logo (Hidden on mobile, visible on md screens and up) -->
+                    <!-- Desktop Logo -->
                     <img src="logo.png" class="hidden md:block" width="300" alt="Full Logo">
                 </a>
             </div>
@@ -114,7 +109,7 @@
         </div>
     </div>
 
-    <!-- Mobile Menu (ukryte domyślnie) -->
+    <!-- Mobile Menu  -->
     <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 shadow-lg">
         <div class="px-4 pt-2 pb-6 space-y-1">
             <a href="#strona-glowna" class="mobile-link block px-3 py-3 rounded-md text-base font-medium text-slate-700 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800">Strona Główna</a>
@@ -155,8 +150,7 @@
                 </div>
 
                 <div class="order-1 lg:order-2 flex justify-center">
-                    <!-- Added responsive sizing: full width on mobile, 800px on lg screens -->
-                    <img src="big_man.png" class="w-full max-w-md lg:max-w-none lg:w-[850px] h-auto hidden md:block" alt="Grafika reprezentacyjna">
+                    <img src="big_man_2.png" class="w-full max-w-md lg:max-w-none lg:w-[850px] h-auto hidden md:block" alt="Grafika reprezentacyjna" id="big_photo">
                 </div>
             </div>
         </div>
@@ -220,7 +214,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
 
                     <!-- Karta Lekarza 1 -->
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 card-hover flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
                         <div class="w-48 h-48 flex-shrink-0">
                             <img src="faces/Dr.Czarniecka-Moroz.webp" class="border rounded-xl mt-2">
                         </div>
@@ -239,24 +233,24 @@
                                 </script>
                             </div>
                             <div class="flex items-center text-sm text-slate-600 dark:text-slate-300">
-                                <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <svg class="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
-                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: Poniedziałki, Środy, Czwartki</h5>
+                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: <ul><li>Poniedziałki 7.30-15.00</li><li>Środy 7.30-15.00</li><li>Czwartki 14.00-17.30</li></ul></h5>
                             </div>
                         </div>
                     </div>
 
                     <!-- Karta Lekarza 2 -->
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 card-hover flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
                         <div class="w-48 h-48 flex-shrink-0">
                             <img src="faces/Dr.Kordyjak-Starczewska.webp" class="border rounded-xl mt-2">
                         </div>
                         <div>
                             <h4 class="text-2xl font-bold text-slate-900 dark:text-white mt-3 md:mt-2">Dr n. med. Ewa Kordyjak-Starczewska</h4>
                             <p class="text-brand-600 dark:text-brand-400 font-medium mb-3">Specjalista psychiatra</p>
-                            <div class="bg-brand-100 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
-                                Wieloletnie doświadczenie kliniczne. Od lat Kierownik Poradni Zdrowia Psychicznego, obecnie Koordynator ds. psychiatrii Wojewódzkiego Szpitala Zespolonego w Toruniu. <span class="hidden" id="span1">Ukończone Studium Pomocy Psychologicznej. W trakcie szkolenia z terapii behawioralno-poznawczej.</span>
+                            <div class="bg-brand-800 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
+                                Mam wieloletnie doświadczenie kliniczne. Pełniłam funkcję Kierownika Poradni Zdrowia Psychicznego i Koordynatora ds. Psychiatrii. Ukończyłam Studium Pomocy Psychologicznej. <span class="hidden" id="span1">Zajmuję się leczeniem zaburzeń psychicznych i uzależnień. Interesuję się również terapią ADHD oraz terapią</span>
                                 <button class="underline" id="rm1">Czytaj więcej...</button>
                                 <script>
                                     const btn1 = document.getElementById('rm1');
@@ -267,24 +261,24 @@
                                 </script>
                             </div>
                             <div class="flex items-center text-sm text-slate-600 dark:text-slate-300">
-                                <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <svg class="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
-                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: Poniedziałki, Wtorki, Czwartki</h5>
+                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: <ul> <li class="">Poniedziałki 12:00-19:00</li> <li>Wtorki 10:00-18:00</li> <li>Czwartki 12:00-19:00</li> </ul></h5>
                             </div>
                         </div>
                     </div>
 
                     <!-- Karta Lekarza 3 -->
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 card-hover flex flex-col sm:flex-row gap-6 items-start">
-                        <div class="w-48 h-48 flex-shrink-0">
-                            <img src="faces/Dr.Zyngiel-Wozniak.webp" class="border rounded-xl mt-2 h-64">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-36 h-36 flex-shrink-0">
+                            <img src="faces/Dr.Zyngiel-Wozniak.webp" class="border rounded-xl mt-2 h-48s">
                         </div>
                         <div>
                             <h4 class="text-2xl font-bold text-slate-900 dark:text-white mt-16 md:mt-2">Lek. med. Irmina Żyngiel-Woźniak</h4>
                             <p class="text-brand-600 dark:text-brand-400 font-medium mb-3">Specjalista psychiatra</p>
-                            <div class="bg-brand-100 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
-                                Zastępca ordynatora II Kliniki Psychiatrii Wojewódzkiego Szpitala Zespolonego, specjalista psychiatra z wieloletnim doświadczeniem w terapii ambulatoryjnej pacjentów w Poradni Zdrowia Psychicznego,<span class="hidden" id="span2"> konsultant psychiatra Zakładu Ubezpieczeń Społecznych oraz Kasy Rolniczego Ubezpieczenia Społecznego w Toruniu, ukończony kurs z terapii poznawczo-behawioralnej.</span>
+                            <div class="bg-brand-800 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
+                                Koordynator Kliniki Psychiatrii Wojewódzkiego Szpitala Zespolonego w Toruniu (oddział kobiecy). Specjalista psychiatra z wieloletnim doświadczeniem zawodowym w leczeniu psychiatrycznym ambulatoryjnym oraz stacjonarnym, <span class="hidden" id="span2"> konsultant psychiatra Zakładu Ubezpieczeń Społecznych, ukończony kurs z terapii poznawczo-behawioralnej. Na codzień zajmuję się leczeniem zaburzeń afektywnych, lękowych, psychotycznych, problemów z bezsennością oraz diagnostyką uzależnień. </span>
                                 <button class="underline" id="rm2">Czytaj więcej...</button>
                             </div>
                             <script>
@@ -295,23 +289,23 @@
                                 });
                             </script>
                             <div class="flex items-center text-sm text-slate-600 dark:text-slate-300">
-                                <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <svg class="w-6 h-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
-                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: Środy, Czwartki</h5>
+                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: <ul><li>Środy 13.20- 18.00</li><li>Czwartki 13.20- 18.00</li></ul></h5>
                             </div>
                         </div>
                     </div>
 
                     <!-- Karta Lekarza 4 -->
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 card-hover flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
                         <div class="w-48 h-48 flex-shrink-0">
                             <img src="faces/Dr.Rolka-Raginia.webp" class="border rounded-xl mt-2">
                         </div>
                         <div>
                             <h4 class="text-2xl font-bold text-slate-900 dark:text-white mt-6 md:mt-2">Lek. med. Barbara Rolka-Raginia</h4>
                             <p class="text-teal-600 dark:text-teal-400 font-medium mb-3">Specjalista psychiatrii dzieci i młodzieży</p>
-                            <div class="bg-brand-100 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
+                            <div class="bg-brand-800 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
                                 Wieloletnie doświadczenie kliniczne w zakresie psychiatrii dzieci i młodzieży, kierownik Poradni Zdrowia Psychicznego dla Dzieci i Młodzieży w Toruniu,<span class="hidden" id="span3"> kierownik Oddziału Dziennego Psychiatrii Dzieci i Młodzieży w Toruniu, terapeuta systemowy.</span>
                                 <button class="underline" id="rm3">Czytaj więcej...</button>
                             </div>
@@ -339,7 +333,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 
                     <!-- Karta Psychologa 1 -->
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 card-hover flex flex-col sm:flex-row gap-6 items-start">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
                         <div class="w-48 h-48 bg-brand-100 rounded-full flex items-center justify-center text-brand-600 flex-shrink-0">
                             <!-- <img src="face2.jpg" class="border rounded-xl"> -->
                             <svg class="w-16 h-16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -348,7 +342,7 @@
                          </div>
                          <div>
                              <h4 class="text-2xl font-bold text-slate-900 dark:text-white">Jolanta Klebba</h4>
-                             <p class="text-brand-900 dark:text-brand-400 font-medium mb-3">Specjalista psycholog kliniczny</p>
+                             <p class="text-brand-900 dark:text-brand-400 font-medium mb-3">Psycholog kliniczny</p>
                              <div class="bg-brand-100 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
                                  Psycholog z wieloletnim doświadczeniem klinicznym w diagnostyce, poradnictwie i terapii ambulatoryjnej (w tym terapii małżeńskiej) pacjentów Poradni Zdrowia Psychicznego dla Dorosłych.<span class="hidden" id="span4"> Ukończone kilkuletnie szkolenie w zakresie terapii systemowej w Instytucie Psychiatrii i Neurologii w Warszawie oraz szkolenie w terapii behawioralno-poznawczej. </span>
                                  <button class="underline" id="rm4">Czytaj więcej...</button>
@@ -368,6 +362,33 @@
                              </div>
                          </div>
                      </div>
+
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-36 h-36 flex-shrink-0">
+                            <img src="faces/Renata-Weglerska.webp" class="border rounded-xl mt-2">
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-slate-900 dark:text-white">Renata Węglerska</h4>
+                            <p class="text-brand-900 dark:text-brand-400 font-medium mb-3">Psycholog kliniczny</p>
+                            <div class="bg-brand-100 dark:bg-slate-700 rounded-xl p-3 border border-slate-100 dark:border-slate-600 mb-3 dark:text-slate-200">
+                                Psycholog kliniczny z wieloletnim doświadczeniem, zdobywanym w szpitalu psychiatrycznym oraz Poradni Zdrowia Psychicznego. Oferuję osobom dorosłym profesjonalną diagnozę i badania psychologiczne <span class="hidden" id="span5"> (ocenę funkcji poznawczych, emocji i osobowości), konsultacje oraz sporządzanie opinii. Zapewniam wsparcie w sytuacjach kryzysowych, chorobie i trudnościach psychicznych, dobierając indywidualne formy pomocy dopasowane do potrzeb pacjenta. </span>
+                                <button class="underline" id="rm5">Czytaj więcej...</button>
+                            </div>
+                            <script>
+                                const btn5 = document.getElementById('rm5');
+                                const span5 = document.getElementById('span5');
+                                btn5.addEventListener('click', () => {
+                                    span5.classList.toggle('hidden');
+                                });
+                            </script>
+                            <div class="flex items-center text-sm text-slate-600 dark:text-slate-300">
+                                <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                <h5 class="text-sm text-slate-900 dark:text-white">Przyjmuje: Poniedziałki, Wtorki</h5>
+                            </div>
+                        </div>
+                    </div>
 
                  </div>
              </div>
@@ -427,14 +448,14 @@
                             <span class="text-slate-700 dark:text-slate-200 font-medium">Dzieci i młodzież</span>
                             <span class="text-sm text-slate-500 dark:text-slate-400">Wizyta pierwszorazowa</span>
                         </div>
-                        <span class="font-bold text-lg text-brand-700 dark:text-brand-400 whitespace-nowrap">400 zł</span>
+                        <span class="font-bold text-lg text-slate-900 dark:text-white">400 zł</span>
                     </li>
                     <li class="flex justify-between items-center px-6 py-5 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
                         <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
                             <span class="text-slate-700 dark:text-slate-200 font-medium">Dzieci i młodzież</span>
                             <span class="text-sm text-slate-500 dark:text-slate-400">Wizyta kolejna</span>
                         </div>
-                        <span class="font-bold text-lg text-brand-700 dark:text-brand-400 whitespace-nowrap">350 zł</span>
+                        <span class="font-bold text-lg text-slate-900 dark:text-white">350 zł</span>
                     </li>
                     <li class="flex justify-between items-center px-6 py-5 hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors">
                         <span class="text-slate-700 dark:text-slate-200 font-medium">Przedłużenie recepty</span>
@@ -568,7 +589,7 @@
                     </div>
                     <h3 class="text-xl font-medium text-white mb-2">Jak dojechać?</h3>
                     <p class="text-slate-400 mb-6 max-w-sm">
-                        Znajdujemy się na I piętrze budynku przy ulicy Szosa Chełmińska 84/86. W pobliżu dostępne są miejsca parkingowe.
+                        Znajdujemy się na I piętrze budynku Domu Zdrowia przy ulicy Szosa Chełmińska 84/86. W pobliżu dostępne są miejsca parkingowe.
                     </p>
                     <a href="https://maps.google.com/?q=Szosa+Chełmińska+84/86,+Toruń" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-6 py-3 border border-brand-500 text-brand-400 hover:bg-brand-500 hover:text-white rounded-lg transition-colors font-medium">
                         Otwórz w Google Maps
@@ -588,18 +609,27 @@
 
 <script>
     document.addEventListener('DOMContentLoaded', async () => {
-        // Ustawienie aktualnego roku w stopce
         document.getElementById('year').textContent = new Date().getFullYear();
-
-        // Obsługa Dark Mode (Ciasteczka i zmiana przyciskiem)
         const themeToggleBtn = document.getElementById('theme-toggle-btn');
+        const bigPhoto = document.getElementById('big_photo');
+        function updatePhoto() {
+            if (!bigPhoto) return;
+            const isDark = document.documentElement.classList.contains('dark');
+            bigPhoto.src = isDark ? 'big_man_2.png' : 'big_man.png';
+        }
+        updatePhoto();
         if (themeToggleBtn) {
             themeToggleBtn.addEventListener('click', () => {
                 document.documentElement.classList.toggle('dark');
                 const isDark = document.documentElement.classList.contains('dark');
-                // Ciasteczko zapamiętujące wybór (ważne rok)
                 document.cookie = `theme=${isDark ? 'dark' : 'light'}; max-age=31536000; path=/`;
+                updatePhoto();
             });
+        }
+        if (photo_dark) {
+            document.getElementById('big_photo').src = 'big_man_2.png';
+        } else {
+            document.getElementById('big_photo').src = 'big_man.png';
         }
 
         // Obsługa Mobile Menu
