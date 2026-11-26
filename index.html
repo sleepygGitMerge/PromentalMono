@@ -150,7 +150,7 @@
                 </div>
 
                 <div class="order-1 lg:order-2 flex justify-center">
-                    <img src="big_man_2.png" class="w-full max-w-md lg:max-w-none lg:w-[850px] h-auto hidden md:block" alt="Grafika reprezentacyjna" id="big_photo">
+                    <img src="big_man_2.png" class="w-full max-w-md lg:max-w-none lg:w-[850px] h-[450px] object-contain hidden md:block"  id="big_photo">
                 </div>
             </div>
         </div>
@@ -271,7 +271,7 @@
 
                     <!-- Karta Lekarza 3 -->
                     <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
-                        <div class="w-36 h-36 flex-shrink-0">
+                        <div class="w-36 h-36 flex-shrink-0 mb-5">
                             <img src="faces/Dr.Zyngiel-Wozniak.webp" class="border rounded-xl mt-2 h-48s">
                         </div>
                         <div>
@@ -363,9 +363,9 @@
                          </div>
                      </div>
 
-                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-6 items-start">
-                        <div class="w-36 h-36 flex-shrink-0">
-                            <img src="faces/Renata-Weglerska.webp" class="border rounded-xl mt-2">
+                    <div class="bg-surface dark:bg-slate-800 rounded-xl p-6 border border-slate-100 dark:border-slate-700 flex flex-col sm:flex-row gap-8 items-start">
+                        <div class="w-36 h-36 flex-shrink-0 mb-14">
+                            <img src="faces/Renata-Weglerska.webp" class="border rounded-xl">
                         </div>
                         <div>
                             <h4 class="text-2xl font-bold text-slate-900 dark:text-white">Renata Węglerska</h4>
@@ -612,24 +612,19 @@
         document.getElementById('year').textContent = new Date().getFullYear();
         const themeToggleBtn = document.getElementById('theme-toggle-btn');
         const bigPhoto = document.getElementById('big_photo');
-        function updatePhoto() {
+        function updateBigPhoto() {
             if (!bigPhoto) return;
             const isDark = document.documentElement.classList.contains('dark');
             bigPhoto.src = isDark ? 'big_man_2.png' : 'big_man.png';
         }
-        updatePhoto();
+        updateBigPhoto();
         if (themeToggleBtn) {
             themeToggleBtn.addEventListener('click', () => {
                 document.documentElement.classList.toggle('dark');
                 const isDark = document.documentElement.classList.contains('dark');
                 document.cookie = `theme=${isDark ? 'dark' : 'light'}; max-age=31536000; path=/`;
-                updatePhoto();
+                updateBigPhoto();
             });
-        }
-        if (photo_dark) {
-            document.getElementById('big_photo').src = 'big_man_2.png';
-        } else {
-            document.getElementById('big_photo').src = 'big_man.png';
         }
 
         // Obsługa Mobile Menu
