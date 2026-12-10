@@ -1,0 +1,118 @@
+@font-face {
+    font-family: 'Inter Variable';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url('../fonts/inter-latin-ext-wght-normal.woff2') format('woff2-variations');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Inter Variable';
+    font-style: normal;
+    font-display: swap;
+    font-weight: 100 900;
+    src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        color-scheme: light;
+    }
+    html.dark {
+        color-scheme: dark;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+        html {
+            scroll-behavior: smooth;
+        }
+    }
+    body {
+        @apply bg-surface text-slate-800 transition-colors duration-300 dark:bg-slate-900 dark:text-slate-200;
+    }
+    /* Fixed header height + breathing room */
+    section[id] {
+        scroll-margin-top: 5.5rem;
+    }
+    :focus-visible {
+        @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-white dark:ring-brand-400 dark:ring-offset-slate-900;
+    }
+    [tabindex='-1']:focus {
+        outline: none;
+        box-shadow: none;
+    }
+}
+
+@layer components {
+    .nav-link {
+        @apply font-medium text-slate-600 transition-colors hover:text-brand-600 dark:text-slate-300 dark:hover:text-brand-400;
+    }
+    .nav-link[aria-current='true'] {
+        @apply text-brand-600 dark:text-brand-400;
+    }
+    .mobile-link {
+        @apply block rounded-md px-3 py-3 text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-brand-400;
+    }
+    .section-title {
+        @apply text-4xl font-bold text-slate-900 sm:text-5xl dark:text-white;
+    }
+    .section-rule {
+        @apply mx-auto h-1 w-16 rounded-full bg-brand-500;
+    }
+
+    .person-card {
+        @apply flex flex-col gap-6 rounded-xl border border-slate-100 bg-surface p-6 sm:flex-row sm:items-start dark:border-slate-700 dark:bg-slate-800;
+    }
+    .person-photo {
+        @apply aspect-[4/5] w-40 flex-shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-brand-100 dark:border-slate-600 dark:bg-slate-700;
+    }
+    .person-photo img {
+        @apply h-full w-full object-cover object-[50%_30%];
+    }
+    .person-name {
+        @apply text-2xl font-bold text-slate-900 dark:text-white;
+    }
+    .person-role {
+        @apply mb-3 font-medium text-brand-600 dark:text-brand-400;
+    }
+    .person-bio {
+        @apply mb-3 rounded-xl border border-slate-100 bg-brand-200 p-3 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200;
+    }
+    .person-bio-alt {
+        @apply bg-brand-100;
+    }
+    .read-more {
+        @apply inline-flex items-center gap-1 rounded underline underline-offset-2 hover:text-brand-700 dark:hover:text-brand-400;
+    }
+    .read-more svg {
+        @apply h-4 w-4 transition-transform motion-reduce:transition-none;
+    }
+    .read-more[aria-expanded='true'] svg {
+        @apply rotate-180;
+    }
+    .person-hours {
+        @apply flex items-start gap-2 text-sm text-slate-900 dark:text-white;
+    }
+
+    .price-row {
+        @apply flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-slate-50 dark:hover:bg-slate-700/50;
+    }
+    .price-name {
+        @apply font-medium text-slate-700 dark:text-slate-200;
+    }
+    .price-value {
+        @apply whitespace-nowrap text-lg font-bold text-slate-900 dark:text-white;
+    }
+
+    .form-label {
+        @apply mb-1 block text-sm font-medium text-stone-700 dark:text-slate-300;
+    }
+    .form-input {
+        @apply w-full rounded-md border border-stone-200 bg-stone-50 px-4 py-2.5 text-stone-800 placeholder-stone-400 transition focus:border-transparent focus:outline-none focus:ring-2 focus:ring-brand-600 dark:border-slate-600 dark:bg-slate-700 dark:text-white dark:placeholder-slate-400;
+    }
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://www.promental-psych.pl/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/1-1600.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/2-1600.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/3-1600.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/4-1600.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/czarniecka-moroz.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/kordyjak-starczewska.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/zyngiel-wozniak.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/rolka-raginia.webp</image:loc></image:image>
+        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/weglerska.webp</image:loc></image:image>
+    </url>
+    <url>
+        <loc>https://www.promental-psych.pl/polityka-prywatnosci.html</loc>
+        <lastmod>2026-12-10</lastmod>
+    </url>
+</urlset>

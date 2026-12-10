@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polityka prywatności – PROMENTAL Gabinety Psychiatryczne i Psychologiczne</title>
+    <meta name="description" content="Polityka prywatności strony promental-psych.pl: administrator danych, cele i podstawy przetwarzania danych z formularza kontaktowego, prawa osób, których dane dotyczą, oraz informacje o plikach cookies.">
+    <link rel="canonical" href="https://www.promental-psych.pl/polityka-prywatnosci.html">
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/assets/img/icons/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/assets/img/icons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+
+    <!-- Must stay inline and before the stylesheet to avoid a flash of the wrong theme -->
+    <script>
+        (function () {
+            try {
+                var theme = localStorage.getItem('theme');
+                var dark = theme ? theme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script src="/assets/js/main.js" defer></script>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+<a href="#tresc" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-md focus:bg-white focus:text-brand-700 focus:shadow-lg dark:focus:bg-slate-800 dark:focus:text-brand-400">Przejdź do treści</a>
+
+<header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800" id="header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <a href="/" class="flex items-center gap-2 rounded">
+                <img src="/assets/img/logo-mini.png" class="block md:hidden" width="60" height="65" alt="PROMENTAL – Centrum Psychiatrii, strona główna">
+                <img src="/assets/img/logo.png" class="hidden md:block" width="300" height="53" alt="PROMENTAL – Centrum Psychiatrii, strona główna">
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="/" class="nav-link">Strona Główna</a>
+                <button type="button" id="theme-toggle-btn" class="p-2 text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800 rounded-full transition-colors" title="Zmień motyw" aria-label="Zmień motyw" aria-pressed="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main id="tresc" class="pt-20 flex-grow bg-white dark:bg-slate-900" tabindex="-1">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-slate-700 dark:text-slate-300 leading-relaxed space-y-10
+                    [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-slate-900 dark:[&_h2]:text-white [&_h2]:mb-4
+                    [&_p]:mb-3 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1.5 [&_ul]:mb-3
+                    [&_.blank]:inline-block [&_.blank]:min-w-[12rem] [&_.blank]:border-b [&_.blank]:border-dashed [&_.blank]:border-slate-400">
+        <header>
+            <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 dark:text-white mb-4">Polityka prywatności</h1>
+            <p class="text-slate-500 dark:text-slate-400">Ostatnia aktualizacja: <span class="blank">&nbsp;</span></p>
+        </header>
+
+        <section>
+            <p>
+                Niniejsza polityka prywatności wyjaśnia, w jaki sposób przetwarzamy dane osobowe osób odwiedzających stronę
+                <strong>www.promental-psych.pl</strong> oraz osób kontaktujących się z nami za pośrednictwem formularza kontaktowego,
+                poczty elektronicznej lub telefonu. Dokument został przygotowany zgodnie z Rozporządzeniem Parlamentu Europejskiego
+                i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).
+            </p>
+            <p>
+                Zasady przetwarzania danych pacjentów w związku z udzielaniem świadczeń zdrowotnych (w tym prowadzenia dokumentacji
+                medycznej) określa odrębna klauzula informacyjna, przekazywana pacjentom przez rejestrację.
+            </p>
+        </section>
+
+        <section>
+            <h2>1. Administrator danych osobowych</h2>
+            <p>Administratorem Twoich danych osobowych jest:</p>
+            <ul>
+                <li>Nazwa: <span class="blank">&nbsp;</span></li>
+                <li>Adres siedziby: <span class="blank">&nbsp;</span></li>
+                <li>NIP: <span class="blank">&nbsp;</span></li>
+                <li>REGON: <span class="blank">&nbsp;</span></li>
+                <li>Adres e-mail do spraw ochrony danych: <span class="blank">&nbsp;</span></li>
+                <li>Telefon: <span class="blank">&nbsp;</span></li>
+            </ul>
+            <p>
+                Inspektor ochrony danych (jeżeli został wyznaczony): <span class="blank">&nbsp;</span>
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Jakie dane przetwarzamy, w jakim celu i na jakiej podstawie</h2>
+            <p><strong>Formularz kontaktowy, e-mail i telefon.</strong> Przetwarzamy dane, które nam przekażesz: imię, nazwisko,
+                adres e-mail, numer telefonu (opcjonalnie) oraz treść wiadomości. Dane wykorzystujemy wyłącznie w celu
+                udzielenia odpowiedzi na zapytanie, w tym umówienia wizyty.</p>
+            <ul>
+                <li>art. 6 ust. 1 lit. b RODO – podjęcie działań na Twoje żądanie przed zawarciem umowy (np. umówienie wizyty),</li>
+                <li>art. 6 ust. 1 lit. f RODO – nasz prawnie uzasadniony interes, jakim jest udzielenie odpowiedzi na zapytanie,</li>
+                <li>art. 9 ust. 2 lit. a RODO – Twoja wyraźna zgoda, w zakresie danych dotyczących zdrowia, które zdecydujesz się
+                    podać w treści wiadomości.</li>
+            </ul>
+            <p>
+                Prosimy, aby w wiadomości podawać wyłącznie informacje niezbędne do umówienia wizyty. Szczegóły dotyczące stanu
+                zdrowia najlepiej omówić bezpośrednio podczas konsultacji.
+            </p>
+            <p><strong>Logi serwera.</strong> Serwer, na którym działa strona, może automatycznie zapisywać podstawowe informacje
+                techniczne (adres IP, datę i godzinę wizyty, rodzaj przeglądarki, adres odwiedzonej podstrony). Dane te przetwarzamy
+                na podstawie art. 6 ust. 1 lit. f RODO w celu zapewnienia bezpieczeństwa i prawidłowego działania strony.</p>
+        </section>
+
+        <section>
+            <h2>3. Okres przechowywania danych</h2>
+            <ul>
+                <li>Wiadomości z formularza i korespondencja e-mail: <span class="blank">&nbsp;</span></li>
+                <li>Logi serwera: <span class="blank">&nbsp;</span></li>
+            </ul>
+            <p>
+                Wiadomości wysłane przez formularz nie są zapisywane na serwerze strony – trafiają bezpośrednio na skrzynkę e-mail
+                rejestracji. Po upływie wskazanych okresów dane są usuwane, chyba że ich dalsze przechowywanie jest wymagane
+                przepisami prawa lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń.
+            </p>
+        </section>
+
+        <section>
+            <h2>4. Odbiorcy danych</h2>
+            <p>Twoje dane mogą być przekazywane wyłącznie podmiotom, które świadczą na naszą rzecz usługi techniczne,
+                na podstawie umów powierzenia przetwarzania danych:</p>
+            <ul>
+                <li>dostawca usług hostingowych: <span class="blank">&nbsp;</span></li>
+                <li>dostawca usług poczty elektronicznej: <span class="blank">&nbsp;</span></li>
+            </ul>
+            <p>Dane mogą zostać udostępnione również organom publicznym, jeżeli obowiązek taki wynika z przepisów prawa.</p>
+        </section>
+
+        <section>
+            <h2>5. Przekazywanie danych poza Europejski Obszar Gospodarczy</h2>
+            <p>
+                Nie przekazujemy danych osobowych do państw spoza Europejskiego Obszaru Gospodarczego. Strona nie pobiera
+                czcionek, skryptów ani innych zasobów z serwerów zewnętrznych.
+            </p>
+        </section>
+
+        <section>
+            <h2>6. Twoje prawa</h2>
+            <p>W związku z przetwarzaniem danych osobowych przysługuje Ci prawo do:</p>
+            <ul>
+                <li>dostępu do swoich danych oraz otrzymania ich kopii (art. 15 RODO),</li>
+                <li>sprostowania danych (art. 16 RODO),</li>
+                <li>usunięcia danych (art. 17 RODO),</li>
+                <li>ograniczenia przetwarzania (art. 18 RODO),</li>
+                <li>przenoszenia danych (art. 20 RODO),</li>
+                <li>wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie (art. 21 RODO),</li>
+                <li>cofnięcia zgody w dowolnym momencie – bez wpływu na zgodność z prawem przetwarzania dokonanego przed jej cofnięciem,</li>
+                <li>wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, www.uodo.gov.pl).</li>
+            </ul>
+            <p>Aby skorzystać ze swoich praw, skontaktuj się z administratorem, korzystając z danych podanych w punkcie 1.</p>
+        </section>
+
+        <section>
+            <h2>7. Dobrowolność podania danych</h2>
+            <p>
+                Podanie danych jest dobrowolne, jednak bez podania imienia, nazwiska, adresu e-mail oraz treści wiadomości nie
+                będziemy mogli odpowiedzieć na zapytanie przesłane przez formularz. Nie podejmujemy decyzji w sposób
+                zautomatyzowany i nie profilujemy użytkowników.
+            </p>
+        </section>
+
+        <section>
+            <h2>8. Pliki cookies i pamięć przeglądarki</h2>
+            <p>
+                Strona nie wykorzystuje plików cookies, narzędzi analitycznych ani reklamowych.
+            </p>
+            <p>
+                Jeżeli samodzielnie zmienisz motyw strony (jasny / ciemny) przyciskiem w nagłówku, Twój wybór zostanie zapisany
+                w pamięci przeglądarki (<em>localStorage</em>) pod nazwą <code>theme</code>, aby przy kolejnej wizycie strona
+                wyświetliła się w wybranym motywie. Zapis ten nie zawiera danych osobowych, nie jest przesyłany na serwer i jest
+                niezbędny do świadczenia funkcji, o którą wyraźnie prosisz, dlatego zgodnie z art. 399 ustawy z dnia 12 lipca
+                2024 r. – Prawo komunikacji elektronicznej nie wymaga zgody. Możesz go usunąć w dowolnej chwili, czyszcząc dane
+                witryny w ustawieniach przeglądarki.
+            </p>
+        </section>
+
+        <section>
+            <h2>9. Linki do serwisów zewnętrznych</h2>
+            <p>
+                Strona zawiera odnośnik do Map Google. Po jego kliknięciu przechodzisz do serwisu Google, w którym obowiązuje
+                polityka prywatności Google. Do momentu kliknięcia odnośnika żadne dane nie są przekazywane do Google.
+            </p>
+        </section>
+
+        <section>
+            <h2>10. Zmiany polityki prywatności</h2>
+            <p>
+                Polityka prywatności może być aktualizowana, np. w związku ze zmianą przepisów lub funkcji strony. Aktualna wersja
+                jest zawsze dostępna na tej stronie wraz z datą ostatniej aktualizacji.
+            </p>
+        </section>
+
+        <p><a href="/" class="text-brand-600 dark:text-brand-400 underline underline-offset-2">&larr; Wróć na stronę główną</a></p>
+    </article>
+</main>
+
+<footer class="bg-brand-900 dark:bg-slate-950 py-8 text-center text-slate-300 text-sm px-4">
+    <p>&copy; <span id="year">2026</span> PROMENTAL Gabinety Psychiatryczne i Psychologiczne. Wszelkie prawa zastrzeżone.</p>
+</footer>
+
+</body>
+</html>
