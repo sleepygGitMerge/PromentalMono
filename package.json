@@ -5,7 +5,8 @@
   "description": "PROMENTAL Gabinety Psychiatryczne i Psychologiczne – www.promental-psych.pl",
   "scripts": {
     "build": "tailwindcss -i src/input.css -o assets/css/site.css --minify",
-    "dev": "tailwindcss -i src/input.css -o assets/css/site.css --watch"
+    "dev": "tailwindcss -i src/input.css -o assets/css/site.css --watch",
+    "start": "python3 -m http.server 8080"
   },
   "repository": {
     "type": "git",
