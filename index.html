@@ -47,8 +47,8 @@
     </script>
 
     <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/site.css">
-    <script src="assets/js/main.js" defer></script>
+    <link rel="stylesheet" href="assets/css/site.css?v=2">
+    <script src="assets/js/main.js?v=2" defer></script>
 
     <script type="application/ld+json">
     {
@@ -231,7 +231,7 @@
             </nav>
 
             <div class="flex items-center space-x-4">
-                <button type="button" id="theme-toggle-btn" class="p-2 text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800 rounded-full transition-colors" title="Zmień motyw" aria-label="Zmień motyw" aria-pressed="false">
+                <button type="button" id="theme-toggle-btn" class="p-2 text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-brand-50 dark:hover:bg-slate-800 rounded-full transition-colors" title="Tryb ciemny" aria-label="Tryb ciemny" aria-pressed="false">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                     </svg>
@@ -359,11 +359,11 @@
                             <img src="assets/img/team/czarniecka-moroz.webp" width="400" height="500" loading="lazy" decoding="async" alt="Lek. med. Agnieszka Czarniecka-Moroz – specjalista psychiatra">
                         </div>
                         <div>
-                            <h4 class="person-name">Lek. med. Agnieszka Czarniecka-Moroz</h4>
+                            <h4 class="person-name" id="name-czarniecka-moroz">Lek. med. Agnieszka Czarniecka-Moroz</h4>
                             <p class="person-role">Specjalista psychiatra</p>
                             <p class="person-bio">
                                 Specjalista psychiatra z wieloletnim doświadczeniem w terapii ambulatoryjnej zaburzeń depresyjnych, lękowych, psychoz, zaburzeń snu oraz uzależnień. <span class="hidden" id="bio-czarniecka-moroz">Zainteresowania zawodowe: zaburzenia psychiczne wieku podeszłego oraz ADHD.</span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-czarniecka-moroz">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-czarniecka-moroz" aria-describedby="name-czarniecka-moroz">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -386,11 +386,11 @@
                             <img src="assets/img/team/kordyjak-starczewska.webp" width="400" height="500" loading="lazy" decoding="async" alt="Dr n. med. Ewa Kordyjak-Starczewska – specjalista psychiatra">
                         </div>
                         <div>
-                            <h4 class="person-name">Dr n. med. Ewa Kordyjak-Starczewska</h4>
+                            <h4 class="person-name" id="name-kordyjak-starczewska">Dr n. med. Ewa Kordyjak-Starczewska</h4>
                             <p class="person-role">Specjalista psychiatra</p>
                             <p class="person-bio">
                                 Mam wieloletnie doświadczenie kliniczne. Pełniłam funkcję Kierownika Poradni Zdrowia Psychicznego i Koordynatora ds. Psychiatrii. Ukończyłam Studium Pomocy Psychologicznej. <span class="hidden" id="bio-kordyjak-starczewska">Zajmuję się leczeniem zaburzeń psychicznych i uzależnień. Interesuję się również terapią ADHD oraz terapią</span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-kordyjak-starczewska">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-kordyjak-starczewska" aria-describedby="name-kordyjak-starczewska">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -413,11 +413,11 @@
                             <img src="assets/img/team/zyngiel-wozniak.webp" width="400" height="500" loading="lazy" decoding="async" alt="Lek. med. Irmina Żyngiel-Woźniak – specjalista psychiatra">
                         </div>
                         <div>
-                            <h4 class="person-name">Lek. med. Irmina Żyngiel-Woźniak</h4>
+                            <h4 class="person-name" id="name-zyngiel-wozniak">Lek. med. Irmina Żyngiel-Woźniak</h4>
                             <p class="person-role">Specjalista psychiatra</p>
                             <p class="person-bio">
                                 Koordynator Kliniki Psychiatrii Wojewódzkiego Szpitala Zespolonego w Toruniu (oddział kobiecy). Specjalista psychiatra z wieloletnim doświadczeniem zawodowym w leczeniu psychiatrycznym ambulatoryjnym oraz stacjonarnym, <span class="hidden" id="bio-zyngiel-wozniak"> konsultant psychiatra Zakładu Ubezpieczeń Społecznych, ukończony kurs z terapii poznawczo-behawioralnej. Na codzień zajmuję się leczeniem zaburzeń afektywnych, lękowych, psychotycznych, problemów z bezsennością oraz diagnostyką uzależnień. </span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-zyngiel-wozniak">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-zyngiel-wozniak" aria-describedby="name-zyngiel-wozniak">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -439,11 +439,11 @@
                             <img src="assets/img/team/rolka-raginia.webp" width="400" height="500" loading="lazy" decoding="async" alt="Lek. med. Barbara Rolka-Raginia – specjalista psychiatrii dzieci i młodzieży">
                         </div>
                         <div>
-                            <h4 class="person-name">Lek. med. Barbara Rolka-Raginia</h4>
+                            <h4 class="person-name" id="name-rolka-raginia">Lek. med. Barbara Rolka-Raginia</h4>
                             <p class="person-role">Specjalista psychiatrii dzieci i młodzieży</p>
                             <p class="person-bio">
                                 Wieloletnie doświadczenie kliniczne w zakresie psychiatrii dzieci i młodzieży, kierownik Poradni Zdrowia Psychicznego dla Dzieci i Młodzieży w Toruniu,<span class="hidden" id="bio-rolka-raginia"> kierownik Oddziału Dziennego Psychiatrii Dzieci i Młodzieży w Toruniu, terapeuta systemowy.</span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-rolka-raginia">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-rolka-raginia" aria-describedby="name-rolka-raginia">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -467,11 +467,11 @@
                             </svg>
                         </div>
                         <div>
-                            <h4 class="person-name">Jolanta Klebba</h4>
+                            <h4 class="person-name" id="name-klebba">Jolanta Klebba</h4>
                             <p class="person-role">Psycholog kliniczny</p>
                             <p class="person-bio person-bio-alt">
                                 Psycholog z wieloletnim doświadczeniem klinicznym w diagnostyce, poradnictwie i terapii ambulatoryjnej (w tym terapii małżeńskiej) pacjentów Poradni Zdrowia Psychicznego dla Dorosłych.<span class="hidden" id="bio-klebba"> Ukończone kilkuletnie szkolenie w zakresie terapii systemowej w Instytucie Psychiatrii i Neurologii w Warszawie oraz szkolenie w terapii behawioralno-poznawczej. </span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-klebba">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-klebba" aria-describedby="name-klebba">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -487,11 +487,11 @@
                             <img src="assets/img/team/weglerska.webp" width="400" height="500" loading="lazy" decoding="async" alt="Renata Węglerska – psycholog kliniczny">
                         </div>
                         <div>
-                            <h4 class="person-name">Renata Węglerska</h4>
+                            <h4 class="person-name" id="name-weglerska">Renata Węglerska</h4>
                             <p class="person-role">Psycholog kliniczny</p>
                             <p class="person-bio person-bio-alt">
                                 Psycholog kliniczny z wieloletnim doświadczeniem, zdobywanym w szpitalu psychiatrycznym oraz Poradni Zdrowia Psychicznego. Oferuję osobom dorosłym profesjonalną diagnozę i badania psychologiczne <span class="hidden" id="bio-weglerska"> (ocenę funkcji poznawczych, emocji i osobowości), konsultacje oraz sporządzanie opinii. Zapewniam wsparcie w sytuacjach kryzysowych, chorobie i trudnościach psychicznych, dobierając indywidualne formy pomocy dopasowane do potrzeb pacjenta. </span>
-                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-weglerska">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+                                <button type="button" class="read-more" aria-expanded="false" aria-controls="bio-weglerska" aria-describedby="name-weglerska">Czytaj więcej...<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
                             </p>
                             <div class="person-hours">
                                 <svg class="w-6 h-6 flex-shrink-0 text-slate-600 dark:text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -533,7 +533,9 @@
                     </button>
                 </div>
 
-                <div id="gallery-thumbnails" class="flex gap-2 sm:gap-4 mt-4 overflow-x-auto pb-2 snap-x relative" style="scrollbar-width: none;">
+                <p id="gallery-status" class="sr-only" aria-live="off" aria-atomic="true">Zdjęcie 1 z 4</p>
+
+                <div id="gallery-thumbnails" class="flex gap-2 sm:gap-4 mt-3 overflow-x-auto px-1 pt-1 pb-2 snap-x relative" style="scrollbar-width: none;">
                     <button type="button" class="gallery-thumb flex-shrink-0 w-24 h-16 sm:w-28 sm:h-20 rounded-md overflow-hidden border-2 transition snap-center border-brand-600 opacity-100" aria-current="true" aria-label="Pokaż zdjęcie 1 z 4" data-src="assets/img/gallery/1-1600.webp" data-srcset="assets/img/gallery/1-800.webp 800w, assets/img/gallery/1-1600.webp 1600w" data-alt="Wnętrze gabinetu PROMENTAL w Toruniu – zdjęcie 1 z 4">
                         <img src="assets/img/gallery/1-thumb.webp" width="390" height="278" loading="lazy" alt="" class="w-full h-full object-cover pointer-events-none">
                     </button>
@@ -612,6 +614,7 @@
                 <h3 class="text-xl font-semibold text-brand-700 dark:text-brand-400 mb-6 text-center">Napisz do nas</h3>
 
                 <form id="contact-form" action="kontakt.php" method="POST" class="space-y-5">
+                    <p class="text-sm text-stone-600 dark:text-slate-300">Pola oznaczone <span class="text-brand-600 dark:text-brand-400" aria-hidden="true">*</span><span class="sr-only">gwiazdką</span> są wymagane.</p>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         <div>
                             <label for="imie" class="form-label">Imię <span class="text-brand-600 dark:text-brand-400" aria-hidden="true">*</span></label>
@@ -643,7 +646,7 @@
                     </div>
 
                     <div class="flex items-start gap-3">
-                        <input type="checkbox" id="zgoda" name="zgoda" value="1" required class="mt-1 h-4 w-4 flex-shrink-0 rounded border-stone-300 text-brand-600 focus:ring-brand-600 dark:border-slate-500 dark:bg-slate-700">
+                        <input type="checkbox" id="zgoda" name="zgoda" value="1" required class="mt-0.5 h-5 w-5 flex-shrink-0 accent-brand-600 dark:accent-brand-400">
                         <label for="zgoda" class="text-sm text-stone-600 dark:text-slate-300">
                             Wyrażam zgodę na przetwarzanie moich danych osobowych podanych w formularzu, w tym danych dotyczących zdrowia zawartych w treści wiadomości, w celu udzielenia odpowiedzi na moje zapytanie. Zgodę mogę w każdej chwili wycofać. <span class="text-brand-600 dark:text-brand-400" aria-hidden="true">*</span>
                         </label>
@@ -653,7 +656,7 @@
                         <a href="polityka-prywatnosci.html" class="underline underline-offset-2 hover:text-brand-600 dark:hover:text-brand-400">Polityce prywatności</a>.
                     </p>
 
-                    <div id="form-status" class="hidden rounded-md px-4 py-3 text-sm" role="status" aria-live="polite"></div>
+                    <div id="form-status" role="status" aria-live="polite" aria-atomic="true"></div>
 
                     <div class="pt-2 text-right">
                         <button type="submit" class="w-full md:w-auto bg-brand-600 hover:bg-brand-700 disabled:opacity-60 disabled:cursor-wait text-white font-medium py-3 px-8 rounded-md transition shadow-sm flex items-center justify-center gap-2 ml-auto">

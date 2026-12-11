@@ -101,6 +101,7 @@
         const thumbContainer = document.getElementById('gallery-thumbnails');
         const thumbs = Array.from(gallery.querySelectorAll('.gallery-thumb'));
         const pauseBtn = document.getElementById('gallery-pause');
+        const liveStatus = document.getElementById('gallery-status');
         if (!mainImg || thumbs.length === 0) return;
 
         const delay = 5000;
@@ -131,17 +132,21 @@
                 t.classList.toggle('opacity-60', !active);
             });
 
+            if (liveStatus) liveStatus.textContent = `Zdjęcie ${current + 1} z ${thumbs.length}`;
+
             // Scroll horizontally only, so the page itself does not jump
             const left = thumb.offsetLeft - thumbContainer.clientWidth / 2 + thumb.clientWidth / 2;
             thumbContainer.scrollTo({ left, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
         };
 
+        // Announce slide changes only while the slideshow is not rotating on its own
         const updateTimer = () => {
             clearInterval(timer);
             timer = null;
             if (!pausedByUser && !hovering && inView && !document.hidden) {
                 timer = setInterval(() => show(current + 1), delay);
             }
+            if (liveStatus) liveStatus.setAttribute('aria-live', timer ? 'off' : 'polite');
         };
 
         const updatePauseBtn = () => {
@@ -214,12 +219,15 @@
             invalid: 'Prosimy uzupełnić wszystkie wymagane pola i zaznaczyć zgodę na przetwarzanie danych.',
             error: 'Nie udało się wysłać wiadomości. Prosimy spróbować ponownie lub zadzwonić do rejestracji: 888-972-737.',
         };
+        // The live region stays in the DOM and only its content changes, so screen readers announce it
         const setStatus = (kind) => {
             const ok = kind === 'ok';
-            status.textContent = messages[kind] || messages.error;
-            status.className = 'rounded-md px-4 py-3 text-sm ' + (ok
+            const message = document.createElement('p');
+            message.textContent = messages[kind] || messages.error;
+            message.className = 'rounded-md px-4 py-3 text-sm ' + (ok
                 ? 'bg-brand-50 text-brand-700 dark:bg-slate-700 dark:text-brand-400'
                 : 'bg-red-50 text-red-800 dark:bg-red-950 dark:text-red-200');
+            status.replaceChildren(message);
         };
 
         // Without JavaScript the PHP script redirects back with ?formularz=...
