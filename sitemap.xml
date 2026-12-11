@@ -3,16 +3,39 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.promental-psych.pl/</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-11</lastmod>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/1-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/2-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/3-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/4-1600.webp</image:loc></image:image>
-        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/czarniecka-moroz.webp</image:loc></image:image>
-        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/kordyjak-starczewska.webp</image:loc></image:image>
-        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/zyngiel-wozniak.webp</image:loc></image:image>
-        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/rolka-raginia.webp</image:loc></image:image>
-        <image:image><image:loc>https://www.promental-psych.pl/assets/img/team/weglerska.webp</image:loc></image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/czarniecka-moroz1.webp</image:loc>
+            <image:title>Lek. med. Agnieszka Czarniecka-Moroz</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/kordyjak-starczewska.webp</image:loc>
+            <image:title>Dr n. med. Ewa Kordyjak-Starczewska</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/zyngiel-wozniak.webp</image:loc>
+            <image:title>Lek. med. Irmina Żyngiel-Woźniak</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/rolka-raginia.webp</image:loc>
+            <image:title>Lek. med. Barbara Rolka-Raginia</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/klebba.webp</image:loc>
+            <image:title>Jolanta Klebba</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/weglerska.webp</image:loc>
+            <image:title>Renata Węglerska</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/marek-osmanski.webp</image:loc>
+            <image:title>Dr Marek Osmański</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://www.promental-psych.pl/polityka-prywatnosci.html</loc>

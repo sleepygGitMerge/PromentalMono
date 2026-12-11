@@ -68,32 +68,26 @@
         @apply block rounded-md px-3 py-3 text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-brand-400;
     }
     .section-title {
-        @apply text-4xl font-bold text-slate-900 sm:text-5xl dark:text-white;
-    }
-    .section-rule {
-        @apply mx-auto h-1 w-16 rounded-full bg-brand-500;
+        @apply text-4xl font-medium text-slate-900 sm:text-5xl dark:text-white;
     }
 
     .person-card {
         @apply flex flex-col gap-6 rounded-xl border border-slate-100 bg-surface p-6 sm:flex-row sm:items-start dark:border-slate-700 dark:bg-slate-800;
     }
     .person-photo {
-        @apply aspect-[4/5] w-40 flex-shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-brand-100 dark:border-slate-600 dark:bg-slate-700;
+        @apply aspect-[4/5] w-40 flex-shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-100 dark:border-slate-600 dark:bg-slate-700;
     }
     .person-photo img {
         @apply h-full w-full object-cover object-[50%_30%];
     }
     .person-name {
-        @apply text-2xl font-bold text-slate-900 dark:text-white;
+        @apply text-2xl font-medium text-slate-900 dark:text-white;
     }
     .person-role {
         @apply mb-3 font-medium text-brand-600 dark:text-brand-400;
     }
     .person-bio {
-        @apply mb-3 rounded-xl border border-slate-100 bg-brand-200 p-3 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200;
-    }
-    .person-bio-alt {
-        @apply bg-brand-100;
+        @apply mb-3 rounded-xl border border-slate-200 bg-white p-3 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200;
     }
     .read-more {
         @apply inline-flex items-center gap-1 rounded underline underline-offset-2 hover:text-brand-700 dark:hover:text-brand-400;
@@ -115,7 +109,7 @@
         @apply font-medium text-slate-700 dark:text-slate-200;
     }
     .price-value {
-        @apply whitespace-nowrap text-lg font-bold text-slate-900 dark:text-white;
+        @apply whitespace-nowrap text-lg font-medium tabular-nums text-slate-900 dark:text-white;
     }
 
     .form-label {

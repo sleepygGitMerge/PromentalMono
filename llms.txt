@@ -1,8 +1,8 @@
 # PROMENTAL – Gabinety Psychiatryczne i Psychologiczne (Toruń)
 
-> Prywatna poradnia psychiatryczna i psychologiczna w Toruniu (Polska). Zespół lekarzy psychiatrów, specjalisty psychiatrii dzieci i młodzieży oraz psychologów klinicznych. Diagnostyka i leczenie zaburzeń psychicznych, wizyty osobiste i teleporady. Wizyty umawia się wyłącznie przez rejestrację.
+> Prywatna poradnia psychiatryczna i psychologiczna w Toruniu (Polska). Zespół lekarzy psychiatrów, specjalisty psychiatrii dzieci i młodzieży, psychologów klinicznych oraz psychoterapeuty. Diagnostyka i leczenie zaburzeń psychicznych, psychoterapia, wizyty osobiste i teleporady. Wizyty umawia się wyłącznie przez rejestrację.
 
-Private psychiatry and psychology practice in Toruń, Poland. Services are provided in Polish.
+Private psychiatry and psychology practice in Toruń, Poland. Services are provided in Polish. One psychotherapist also sees adults in English and French.
 
 ## Kontakt i rejestracja
 
@@ -15,7 +15,7 @@ Private psychiatry and psychology practice in Toruń, Poland. Services are provi
 
 ## Zakres leczenia
 
-Depresja, stres, zaburzenia lękowe, nerwicowe, schizofrenia, choroba afektywna dwubiegunowa, zespół natręctw, otępienia, zaburzenia zachowania i osobowości, ADHD, zaburzenia snu, uzależnienia, psychiatria dzieci i młodzieży, terapia małżeńska, diagnoza i testy psychologiczne.
+Depresja, stres, zaburzenia lękowe, nerwicowe, schizofrenia, choroba afektywna dwubiegunowa, zespół natręctw, otępienia, zaburzenia zachowania i osobowości, ADHD, zaburzenia snu, uzależnienia, psychiatria dzieci i młodzieży, terapia małżeńska, psychoterapia indywidualna, terapia par, diagnoza i testy psychologiczne.
 
 ## Specjaliści
 
@@ -28,6 +28,7 @@ Depresja, stres, zaburzenia lękowe, nerwicowe, schizofrenia, choroba afektywna 
 ### Psycholodzy
 - Jolanta Klebba – psycholog kliniczny (diagnostyka, poradnictwo, terapia, w tym terapia małżeńska; terapia systemowa i behawioralno-poznawcza). Przyjmuje: poniedziałki, wtorki.
 - Renata Węglerska – psycholog kliniczny (diagnoza i badania psychologiczne dorosłych, ocena funkcji poznawczych, emocji i osobowości, opinie, wsparcie w kryzysie). Przyjmuje: poniedziałki, wtorki.
+- Dr Marek Osmański – psychoterapeuta osób dorosłych, psycholog, doktor nauk humanistycznych, certyfikowany psychoterapeuta PTP, absolwent 4-letniej szkoły psychoterapii w Ośrodku INTRA. Nurt humanistyczny, gestalt i poznawczo-behawioralny. Terapia indywidualna (zaburzenia lękowe, depresja, zaburzenia osobowości, DDA, praca ze stratą) oraz terapia par. Sesje także po angielsku i francusku. Przyjmuje: poniedziałki, piątki.
 
 ## Cennik
 
@@ -37,7 +38,7 @@ Depresja, stres, zaburzenia lękowe, nerwicowe, schizofrenia, choroba afektywna 
 - Dzieci i młodzież – wizyta kolejna: 350 zł
 - Przedłużenie recepty: 80 zł
 - Wystawienie zaświadczenia poza wizytą: 80 zł
-- Wizyta u psychologa: 170 zł
+- Wizyta u psychologa: 180 zł
 - Testy psychologiczne: 300–400 zł
 
 ## Strony
