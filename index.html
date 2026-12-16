@@ -47,7 +47,7 @@
     </script>
 
     <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/site.css?v=8">
+    <link rel="stylesheet" href="assets/css/site.css?v=9">
     <script src="assets/js/main.js?v=2" defer></script>
 
     <script type="application/ld+json">
@@ -246,12 +246,12 @@
         <div class="flex justify-between items-center h-20">
             <div class="flex-shrink-0 flex items-center">
                 <a href="#strona-glowna" class="flex items-center gap-2 rounded">
-                    <img src="assets/img/logo-mini.png" class="block md:hidden" width="60" height="65" alt="PROMENTAL – Centrum Psychiatrii">
-                    <img src="assets/img/logo.png" class="hidden md:block" width="300" height="53" alt="PROMENTAL – Centrum Psychiatrii">
+                    <img src="assets/img/logo-mini.png" class="block lg:hidden" width="60" height="65" alt="PROMENTAL – Centrum Psychiatrii">
+                    <img src="assets/img/logo.png" class="hidden h-10 w-auto lg:block xl:h-[53px]" width="300" height="53" alt="PROMENTAL – Centrum Psychiatrii">
                 </a>
             </div>
 
-            <nav class="hidden md:flex space-x-8" aria-label="Menu główne">
+            <nav class="hidden shrink-0 items-center gap-5 lg:flex xl:gap-8" aria-label="Menu główne">
                 <a href="#strona-glowna" class="nav-link">Strona Główna</a>
                 <a href="#o-nas" class="nav-link">O Nas</a>
                 <a href="#specjalisci" class="nav-link">Specjaliści</a>
@@ -270,7 +270,7 @@
                     </svg>
                 </button>
 
-                <button type="button" id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400" aria-label="Otwórz menu" aria-controls="mobile-menu" aria-expanded="false">
+                <button type="button" id="mobile-menu-btn" class="lg:hidden p-2 rounded-md text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400" aria-label="Otwórz menu" aria-controls="mobile-menu" aria-expanded="false">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" data-icon="open" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
@@ -282,7 +282,7 @@
         </div>
     </div>
 
-    <nav id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 shadow-lg" aria-label="Menu główne (mobilne)">
+    <nav id="mobile-menu" class="hidden bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 shadow-lg lg:hidden" aria-label="Menu główne (mobilne)">
         <div class="px-4 pt-2 pb-6 space-y-1">
             <a href="#strona-glowna" class="mobile-link">Strona Główna</a>
             <a href="#o-nas" class="mobile-link">O Nas</a>
