@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.promental-psych.pl/</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/1-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/2-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/3-1600.webp</image:loc></image:image>
@@ -35,6 +35,10 @@
         <image:image>
             <image:loc>https://www.promental-psych.pl/assets/img/team/marek-osmanski.webp</image:loc>
             <image:title>Dr Marek Osmański</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.promental-psych.pl/assets/img/map-dom-zdrowia.webp</image:loc>
+            <image:title>Mapa dojazdu do Domu Zdrowia, ul. Szosa Chełmińska 84/86, Toruń</image:title>
         </image:image>
     </url>
     <url>
