@@ -3,13 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://www.promental-psych.pl/</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-30</lastmod>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/1-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/2-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/3-1600.webp</image:loc></image:image>
         <image:image><image:loc>https://www.promental-psych.pl/assets/img/gallery/4-1600.webp</image:loc></image:image>
         <image:image>
-            <image:loc>https://www.promental-psych.pl/assets/img/team/czarniecka-moroz1.webp</image:loc>
+            <image:loc>https://www.promental-psych.pl/assets/img/team/czarniecka-moroz.webp</image:loc>
             <image:title>Lek. med. Agnieszka Czarniecka-Moroz</image:title>
         </image:image>
         <image:image>
@@ -43,6 +43,6 @@
     </url>
     <url>
         <loc>https://www.promental-psych.pl/polityka-prywatnosci.html</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-30</lastmod>
     </url>
 </urlset>

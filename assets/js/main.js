@@ -220,7 +220,7 @@
             error: 'Nie udało się wysłać wiadomości. Prosimy spróbować ponownie lub zadzwonić do rejestracji: 888-972-737.',
         };
         // The live region stays in the DOM and only its content changes, so screen readers announce it
-        const setStatus = (kind) => {
+        const setStatus = (kind, reason) => {
             const ok = kind === 'ok';
             const message = document.createElement('p');
             message.textContent = messages[kind] || messages.error;
@@ -228,12 +228,19 @@
                 ? 'bg-brand-50 text-brand-700 dark:bg-slate-700 dark:text-brand-400'
                 : 'bg-red-50 text-red-800 dark:bg-red-950 dark:text-red-200');
             status.replaceChildren(message);
+            if (!ok && reason) {
+                const detail = document.createElement('p');
+                detail.className = 'mt-2 text-sm text-red-800 dark:text-red-200';
+                detail.textContent = reason;
+                status.appendChild(detail);
+            }
         };
 
         // Without JavaScript the PHP script redirects back with ?formularz=...
-        const result = new URLSearchParams(window.location.search).get('formularz');
+        const params = new URLSearchParams(window.location.search);
+        const result = params.get('formularz');
         if (result) {
-            setStatus(result);
+            setStatus(result, params.get('powod') || '');
             history.replaceState(null, '', window.location.pathname + window.location.hash);
         }
 
@@ -247,7 +254,7 @@
                     headers: { Accept: 'application/json' },
                 });
                 const data = await response.json().catch(() => ({}));
-                setStatus(data.status || (response.ok ? 'ok' : 'error'));
+                setStatus(data.status || (response.ok ? 'ok' : 'error'), data.reason || '');
                 if (data.status === 'ok') form.reset();
             } catch (err) {
                 setStatus('error');
